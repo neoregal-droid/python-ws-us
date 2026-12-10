@@ -4,7 +4,7 @@ name: python-ws-us
 package: .
 locality:
   regions:
-    - us-ashburn
+    - us-losa1
 
 
 
