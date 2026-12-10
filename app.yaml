@@ -1,0 +1,14 @@
+kind: wasmer.io/App.v0
+owner: neoregal
+name: python-ws-us
+package: .
+locality:
+  regions:
+    - us-ashburn
+
+
+
+
+
+
+
